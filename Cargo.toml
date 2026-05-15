@@ -1,0 +1,56 @@
+[package]
+name = "Wren_Term"
+version = "0.1.0"
+edition = "2024"
+description = "AI-first cross-platform terminal emulator"
+authors = ["Wren"]
+license = "MIT"
+
+[[bin]]
+name = "wren_term"
+path = "src/main.rs"
+
+[dependencies]
+# UI
+egui = "0.31"
+eframe = { version = "0.31", features = ["wayland", "x11", "default_fonts"] }
+egui_extras = "0.31"
+egui-winit = "0.31"
+
+# Terminal
+termwiz = "0.23.3"
+cosmic-text = "0.19.0"
+crossfont = "0.9.0"
+
+# Async
+tokio = { version = "1.52", features = ["full"] }
+tokio-pty-process = "0.4.0"
+futures = "0.3"
+
+# Network
+reqwest = { version = "0.13.3", features = ["json", "stream"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+
+# Graphics
+wgpu = "29.0.3"
+
+# Clipboard
+arboard = "3.6.1"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Utility
+thiserror = "2.0"
+anyhow = "1.0"
+uuid = { version = "1.0", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+lazy_static = "1.4"
+parking_lot = "0.12"
+
+# Markdown
+pulldown-cmark = "0.12"
+pulldown-cmark-to-cmark = "22.0"
