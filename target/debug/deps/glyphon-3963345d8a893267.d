@@ -1,0 +1,12 @@
+/home/hermes/code/Wren_Term/target/debug/deps/glyphon-3963345d8a893267.d: /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/lib.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/cache.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/custom_glyph.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/error.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/text_atlas.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/text_render.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/viewport.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/shader.wgsl
+
+/home/hermes/code/Wren_Term/target/debug/deps/libglyphon-3963345d8a893267.rmeta: /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/lib.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/cache.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/custom_glyph.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/error.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/text_atlas.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/text_render.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/viewport.rs /home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/shader.wgsl
+
+/home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/lib.rs:
+/home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/cache.rs:
+/home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/custom_glyph.rs:
+/home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/error.rs:
+/home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/text_atlas.rs:
+/home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/text_render.rs:
+/home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/viewport.rs:
+/home/hermes/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glyphon-0.11.0/src/shader.wgsl:
