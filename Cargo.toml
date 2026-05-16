@@ -1,7 +1,7 @@
 [package]
 name = "wren_term"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 rust-version = "1.95"
 authors = ["Wrenbjor"]
 description = "AI-first terminal emulator built with Rust"
@@ -12,6 +12,17 @@ repository = "https://github.com/Wrenbjor/Wren_Term"
 # Terminal engine
 alacritty_terminal = { version = "0.26", features = ["serde"] }
 alacritty_config = "0.2"
+
+# PTY support
+portable-pty = "0.9"
+vte = "0.13"
+
+# Channels
+crossbeam-channel = "0.5"
+crossbeam = "0.8"
+
+# Native libraries
+raw-window-handle = "0.6"
 
 # UI framework
 egui = "0.34"
@@ -24,8 +35,9 @@ fontdue = "0.9"
 
 # Async runtime
 tokio = { version = "1", features = ["full"] }
-reqwest = { version = "0.13", features = ["stream", "json"] }
+reqwest = { version = "0.11", features = ["stream", "json", "blocking"] }
 futures = "0.3"
+futures-util = "0.3"
 
 # Serialization
 serde = { version = "1", features = ["derive"] }
@@ -41,7 +53,6 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 
 # Text and shell
-shellexec = "0.1"
 shell-words = "1"
 
 # Utility
@@ -49,6 +60,7 @@ chrono = { version = "0.4", features = ["serde"] }
 once_cell = "1"
 dirs = "6"
 which = "7"
+colored = "2"
 
 [dev-dependencies]
 criterion = "0.5"

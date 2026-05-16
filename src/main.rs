@@ -1,38 +1,30 @@
-//! Wren_Term — AI-first terminal emulator
-//! 
-//! A modern cross-platform terminal emulator with an integrated AI sidebar
-//! that has direct, bidirectional communication with the terminal.
+//! Wren_Term — AI-First Terminal Emulator
+//!
+//! A Rust application that combines a real terminal emulator with AI chat
+//! and an agent loop for intelligent command execution.
 
-use std::env;
 use color_eyre::Result;
 use tracing;
 
 mod ai;
+mod agent;
 mod app;
 mod config;
-mod shell;
 mod terminal;
+mod shell;
 mod ui;
 
 fn main() -> Result<()> {
-    // Initialize error reporting
     color_eyre::install()?;
-    
-    // Initialize logging
     tracing_subscriber::fmt()
-        .with_env_filter(tracing_subscriber::EnvFilter::try_from_default_env()
-            .unwrap_or_else(|_| "wren_term=info,alacritty_terminal=warn".into()))
+        .with_max_level(tracing::Level::DEBUG)
         .init();
-    
-    tracing::info!("Wren_Term starting v{}", env!("CARGO_PKG_VERSION"));
-    
-    // Load configuration
+
+    tracing::info!("Wren_Term starting up...");
+
     let config = config::load_config()?;
-    tracing::info!("Config loaded: {} providers configured", config.providers.len());
-    
-    // Initialize the app
-    let app = app::App::new(config)?;
-    app.run()?;
-    
-    Ok(())
+    tracing::info!("Loaded config with {} providers", config.providers.len());
+
+    let app = app::App::new(config);
+    app.run()
 }
